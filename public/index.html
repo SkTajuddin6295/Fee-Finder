@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Math Chatbot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 AI Math Chatbot</h1>
+            <p class="subtitle">Your intelligent mathematical problem solver</p>
+        </header>
+
+        <div class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <strong>Math Bot:</strong>
+                        <p>Hello! I'm your AI Math Assistant. I can help you with:</p>
+                        <ul>
+                            <li>Solving calculations and equations</li>
+                            <li>Explaining mathematical concepts</li>
+                            <li>Providing formulas and methods</li>
+                        </ul>
+                        <p>Try asking me a math question!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <textarea
+                    id="userInput"
+                    placeholder="Ask a math question... (e.g., 'Calculate 25 * 4 + 10' or 'Explain quadratic equations')"
+                    rows="2"
+                ></textarea>
+                <button id="sendButton" onclick="sendMessage()">
+                    <span id="buttonText">Send</span>
+                    <span id="buttonLoader" class="loader" style="display: none;"></span>
+                </button>
+            </div>
+
+            <div class="examples">
+                <p><strong>Example questions:</strong></p>
+                <div class="example-buttons">
+                    <button class="example-btn" onclick="setExample('Calculate sqrt(144) + 25')">Calculate sqrt(144) + 25</button>
+                    <button class="example-btn" onclick="setExample('What is 2^8?')">What is 2^8?</button>
+                    <button class="example-btn" onclick="setExample('Explain the Pythagorean theorem')">Explain Pythagorean theorem</button>
+                    <button class="example-btn" onclick="setExample('What is sin(30)?')">What is sin(30)?</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
